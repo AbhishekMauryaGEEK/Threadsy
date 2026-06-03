@@ -31,7 +31,7 @@ const io=new Server(server,
  * **/
 io.on('connection',(Socket)=>{
 // Every single device that connects gets given a unique ID string
-console.log(`📡 A user connected! Handshake ID: ${socket.id}`);
+console.log(` A user connected! Handshake ID: ${socket.id}`);
 /**
      *  1. The "join_room" Listener
      * Sockets use Rooms to isolate messages so they don't leak to everyone.
